@@ -1,0 +1,5 @@
+com\nagarjun\com\pokedex\pokemon\controller\PokemonController.class
+com\nagarjun\com\pokedex\PokedexApplication.class
+com\nagarjun\com\pokedex\pokemon\service\PokemonService.class
+com\nagarjun\com\pokedex\pokemon\model\Pokemon.class
+com\nagarjun\com\pokedex\pokemon\service\impl\PokemonServiceImpl.class
